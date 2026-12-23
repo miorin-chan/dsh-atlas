@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "模块化改良计划",
+    "description": "DeepSeek Harness Atlas，模块化改良计划的导览。在「插件 → 万物」发现和管理插件，在「设置 → 模块化改良计划」调整偏好。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

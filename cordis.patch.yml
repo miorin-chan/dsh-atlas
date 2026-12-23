@@ -1,0 +1,7 @@
+# Mounts the two entry plugins of the series. Each row keeps the id its own bundle uses,
+# so saved row settings carry over between this bundle and a separate installation.
+- insert:
+    - id: dsh-atlas-universe
+      name: '@miorin/dsh-atlas-universe'
+    - id: dsh-atlas-profile
+      name: '@miorin/dsh-atlas-profile'

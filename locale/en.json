@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Modular Improvement Plan",
+    "description": "DeepSeek Harness Atlas, a guide to the modular improvement plan for DeepSeek Harness. Discover and manage plugins in Plugins → Universe, and adjust them in Settings → Atlas.",
+    "detail": "docs/DETAIL.md"
+  }
+}

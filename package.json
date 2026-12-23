@@ -1,0 +1,60 @@
+{
+  "name": "@miorin/dsh-atlas",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "DeepSeek Harness Atlas, a guide to the modular improvement plan for DeepSeek Harness.",
+  "type": "module",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "atlas"
+  ],
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "AGENTS.md",
+    "AGENTS.local.md",
+    "DESIGN.md",
+    "docs/README.md",
+    "docs/VERIFICATION.md",
+    "docs/DETAIL.md",
+    "docs/DETAIL.zh.md"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test"
+  },
+  "dependencies": {
+    "@miorin/dsh-atlas-profile": "^0.2.0",
+    "@miorin/dsh-atlas-universe": "^0.1.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miorin-chan/dsh-atlas.git"
+  },
+  "homepage": "https://github.com/miorin-chan/dsh-atlas#readme",
+  "bugs": {
+    "url": "https://github.com/miorin-chan/dsh-atlas/issues"
+  }
+}
