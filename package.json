@@ -42,8 +42,8 @@
     "check": "node --test"
   },
   "dependencies": {
-    "@miorin/dsh-atlas-profile": "^0.2.0",
-    "@miorin/dsh-atlas-universe": "^0.1.0"
+    "@miorin/dsh-atlas-profile": "^0.2.1",
+    "@miorin/dsh-atlas-universe": "^0.1.1"
   },
   "publishConfig": {
     "access": "public",
