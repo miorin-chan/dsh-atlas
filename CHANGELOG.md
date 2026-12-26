@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — 2026-12-26
+
+- Update **Universe Modular Improvement Plan** (`@miorin/dsh-atlas-universe`) to `^0.1.2`
+  and **Profile Modular Improvement Plan** (`@miorin/dsh-atlas-profile`) to `^0.2.2`,
+  installing reviewed plugin versions directly and surfacing host and package-manager failure details.
+
 ## 0.1.0
 
 - Install **Universe Modular Improvement Plan** (`@miorin/dsh-atlas-universe`)
