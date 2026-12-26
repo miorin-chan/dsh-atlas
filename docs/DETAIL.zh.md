@@ -1,1 +1,1 @@
-<!-- 不配图：本插件没有自己的页面，DSH 已在本页列出两个子插件。仓库公开后补上使用指南链接。 -->
+[查看使用指南](https://github.com/miorin-chan/dsh-atlas/blob/main/README.zh.md)
