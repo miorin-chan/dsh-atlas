@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 — 2026-12-28
+
+- Require Universe `^0.1.3` and Profile `^0.2.4` so existing installations receive workflow notices,
+  platform labels and the updated preset catalog.
+
 ## 0.1.1 — 2026-12-26
 
 - Update **Universe Modular Improvement Plan** (`@miorin/dsh-atlas-universe`) to `^0.1.2`
