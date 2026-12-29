@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5 — 2026-12-29
+
+- Require Universe `^0.1.6` and Profile `^0.2.7` so existing installations switch to the built-in sub-plugins
+  of `@miorin/dsh-activity-hub` `0.1.4`, drop the three retired standalone activity collector packages
+  from both catalogs, and pick up `@miorin/dsh-plugin-search` `0.1.4`.
+
 ## 0.1.4 — 2026-12-29
 
 - Require Universe `^0.1.5` and Profile `^0.2.6` so existing installations drop retired **Local Instruct Models**
