@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 — 2026-12-28
+
+- Require Universe `^0.1.4` and Profile `^0.2.5` so existing installations receive **Desktop input**
+  in both catalogs and shared diagnostic updates.
+
 ## 0.1.2 — 2026-12-28
 
 - Require Universe `^0.1.3` and Profile `^0.2.4` so existing installations receive workflow notices,
