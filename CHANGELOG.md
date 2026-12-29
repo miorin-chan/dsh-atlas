@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.6 — 2026-12-29
+
+- Require Universe `^0.1.7` and Profile `^0.2.8` to finalize the DSH `0.4.0` lineup,
+  drop embedded leaf package versions from the offline Profile catalog, and pick up Universe three-column search
+  and keyboard focus shortcuts.
+
 ## 0.1.5 — 2026-12-29
 
 - Require Universe `^0.1.6` and Profile `^0.2.7` so existing installations switch to the built-in sub-plugins
