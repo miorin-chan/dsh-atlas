@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4 — 2026-12-29
+
+- Require Universe `^0.1.5` and Profile `^0.2.6` so existing installations drop retired **Local Instruct Models**
+  from both catalogs, mark **Close shortcuts** as macOS-only, and refresh **Draft glossary** copy
+  in Profile's bundled catalog.
+
 ## 0.1.3 — 2026-12-28
 
 - Require Universe `^0.1.4` and Profile `^0.2.5` so existing installations receive **Desktop input**
