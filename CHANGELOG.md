@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7 — 2026-12-29
+
+- Require Universe `^0.1.8` and Profile `^0.2.9` to offer Workspace commands with its workflow notice.
+- Include Universe bulk installation and removal while keeping the independent recovery tool outside Atlas.
+
 ## 0.1.6 — 2026-12-29
 
 - Require Universe `^0.1.7` and Profile `^0.2.8` to finalize the DSH `0.4.0` lineup,

@@ -1,6 +1,6 @@
 {
   "name": "@miorin/dsh-atlas",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "license": "MIT",
   "description": "DeepSeek Harness Atlas, a guide to the modular improvement plan for DeepSeek Harness.",
   "type": "module",
@@ -42,8 +42,8 @@
     "check": "node --test"
   },
   "dependencies": {
-    "@miorin/dsh-atlas-profile": "^0.2.8",
-    "@miorin/dsh-atlas-universe": "^0.1.7"
+    "@miorin/dsh-atlas-profile": "^0.2.9",
+    "@miorin/dsh-atlas-universe": "^0.1.8"
   },
   "publishConfig": {
     "access": "public",
