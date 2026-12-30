@@ -9,20 +9,20 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-atlas-profile':
-        specifier: ^0.2.9
-        version: 0.2.9
+        specifier: ^0.2.10
+        version: 0.2.10
       '@miorin/dsh-atlas-universe':
-        specifier: ^0.1.8
-        version: 0.1.8
+        specifier: ^0.1.9
+        version: 0.1.9
 
 packages:
 
-  '@miorin/dsh-atlas-profile@0.2.9':
-    resolution: {integrity: sha512-/lav76TA/Iz3+K6QAA7KPM9n6+f9cRRAqzV7cbHuSZhzgNmqVRW77ULm04mUf2tnBlAdpMRKX3HRVV0LJo9DyQ==}
+  '@miorin/dsh-atlas-profile@0.2.10':
+    resolution: {integrity: sha512-9mT/b+EcEpfES/PC6zEW3YU8bW/E+owG8xurAXTHeQUYfgzrWoNlIdOTFUcTSKC/KzPGgg++1XQt9T3V1bImdw==}
     engines: {dsh: '>=0.3.0-rc.4'}
 
-  '@miorin/dsh-atlas-universe@0.1.8':
-    resolution: {integrity: sha512-evyhfgxhzdHrILLq598aCnAulQ/P8n6nhrZ0b3dwcqOM/OpS/sVcE3G3mRJpVvpyoH4lIVjMnVmvUGNNs29Y1g==}
+  '@miorin/dsh-atlas-universe@0.1.9':
+    resolution: {integrity: sha512-L9if4RUd4Psu3pO1QjjTwX/iIRS/0LE9S/ILLkWhHMcBU4cXgLgPqKPF+AbN8MS7hEm7KQvfdSZKWxiWIwS/6Q==}
     engines: {dsh: '>=0.3.0-rc.4'}
 
   semver@7.8.6:
@@ -32,9 +32,9 @@ packages:
 
 snapshots:
 
-  '@miorin/dsh-atlas-profile@0.2.9': {}
+  '@miorin/dsh-atlas-profile@0.2.10': {}
 
-  '@miorin/dsh-atlas-universe@0.1.8':
+  '@miorin/dsh-atlas-universe@0.1.9':
     dependencies:
       semver: 7.8.6
 

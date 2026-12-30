@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.8 — 2026-12-30
+
+- Require Universe `^0.1.9` and Profile `^0.2.10` to list Mobile utilities and Plugin page tools.
+  The eight features retain individual switches.
+  Both composer options are off by default.
+- Remove Agent preset switch from both catalogs.
+  DSH 0.4.1 locks the preset after the first turn.
+
 ## 0.1.7 — 2026-12-29
 
 - Require Universe `^0.1.8` and Profile `^0.2.9` to offer Workspace commands with its workflow notice.
