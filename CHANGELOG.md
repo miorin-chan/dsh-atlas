@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 — 2026-12-30
+
+- Require Universe `^0.1.10` and Profile `^0.2.11` to recognize `@miorin/dsh-shortcut-swap`.
+
 ## 0.1.8 — 2026-12-30
 
 - Require Universe `^0.1.9` and Profile `^0.2.10` to list Mobile utilities and Plugin page tools.
