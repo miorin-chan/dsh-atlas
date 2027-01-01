@@ -9,33 +9,49 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-atlas-profile':
-        specifier: ^0.2.11
-        version: 0.2.11
+        specifier: ^0.2.12
+        version: 0.2.12
       '@miorin/dsh-atlas-universe':
-        specifier: ^0.1.10
-        version: 0.1.10
+        specifier: ^0.1.11
+        version: 0.1.11
 
 packages:
 
-  '@miorin/dsh-atlas-profile@0.2.11':
-    resolution: {integrity: sha512-AxD2kJJ02WEn7kl7YttiG2ncKu2HdrFZMV9BUGSgJaLumhFgDAdOqe+rqBgigJNLVJSZo1BlmmR5EWn6mzTz7A==}
+  '@miorin/dsh-atlas-profile@0.2.12':
+    resolution: {integrity: sha512-wncGMpG0rIbBZMqqkD3bfbIAhzE6/iLA+RLmUFnWXcs5a2DmqqW8raz458dAln78398D3HbA+eMsYj1/TU1fZw==}
     engines: {dsh: '>=0.3.0-rc.4'}
 
-  '@miorin/dsh-atlas-universe@0.1.10':
-    resolution: {integrity: sha512-Ajl/GWCapS9oZa9MN238YBb+9h2ErRqVpNz1jiEU2RRPnjot/HoPu64QhTOjd1FdynF7vriYqkPgNgan9ghszA==}
+  '@miorin/dsh-atlas-universe@0.1.11':
+    resolution: {integrity: sha512-apYmJKyQEphDoymq6DYmQsTumntvayQQSirghVF0QFKustZ/8a7q436rzu4ZzgokM7eBgE9pFxs9ROsrlwakbQ==}
     engines: {dsh: '>=0.3.0-rc.4'}
+
+  '@zip.js/zip.js@2.31.1':
+    resolution: {integrity: sha512-g4M77DgIk9cKzBOg5PpUZzmNNJ2zhCRo9eFI23V53zXPp+8X4MHHR4LI1PMwvml5x4U6IVP4sdR28Nc+ZtMoLw==}
+    engines: {bun: '>=0.7.0', deno: '>=1.0.0', node: '>=18.0.0'}
 
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
+  yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
+    hasBin: true
+
 snapshots:
 
-  '@miorin/dsh-atlas-profile@0.2.11': {}
+  '@miorin/dsh-atlas-profile@0.2.12':
+    dependencies:
+      '@zip.js/zip.js': 2.31.1
+      yaml: 2.9.1
 
-  '@miorin/dsh-atlas-universe@0.1.10':
+  '@miorin/dsh-atlas-universe@0.1.11':
     dependencies:
       semver: 7.8.6
 
+  '@zip.js/zip.js@2.31.1': {}
+
   semver@7.8.6: {}
+
+  yaml@2.9.1: {}
