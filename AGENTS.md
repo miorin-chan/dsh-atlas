@@ -26,4 +26,4 @@ Bundle-specific rules for `@miorin/dsh-atlas`, supplementing the enclosing works
 
 ## Check and format
 
-- Run `pnpm install --frozen-lockfile`, then `npm test` and `npm pack --dry-run --json` to verify.
+- Run `pnpm install --frozen-lockfile`, then `pnpm test` and `pnpm pack --dry-run --json` to verify.
